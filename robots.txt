@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cscmaneri.org/sitemap.xml

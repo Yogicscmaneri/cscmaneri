@@ -1,0 +1,35 @@
+{
+  "name": "CSC MANERI - Digital Seva & Apuni Sarkar Kendra",
+  "short_name": "CSC MANERI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F0F2F5",
+  "theme_color": "#0866FF",
+  "description": "47+ online government & digital services, Apuni Sarkar certificates, PAN Card, Vehicle Insurance, PMFBY, PDF/Photo Tools, UKSSSC/UKPSC Exam Alerts & Yoga eBooks at Maneri, Uttarkashi.",
+  "categories": [
+    "government",
+    "utilities",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
